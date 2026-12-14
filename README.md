@@ -4,6 +4,14 @@
 
 This repository is the central showcase for my seven QA engineering projects. The projects demonstrate hands-on work in manual and functional testing, REST API testing, backend validation, database testing, UI automation, and CI/CD.
 
+## Portfolio Overview
+
+For a concise recruiter-friendly introduction to my QA focus, technical capabilities, and portfolio audit snapshot, start here:
+
+[**Read the QA Portfolio Overview →**](PORTFOLIO-OVERVIEW.md)
+
+The overview is intentionally separate from the project list below, so visitors can get the big picture first and explore individual repositories afterward.
+
 ## Project Portfolio
 
 ### 1. [Spring Boot API Testing](https://github.com/demrkmoore-cell/Spring-Boot-API-Testing)
