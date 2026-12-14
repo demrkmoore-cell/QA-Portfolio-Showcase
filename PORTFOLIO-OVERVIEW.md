@@ -39,9 +39,11 @@ The portfolio includes projects in:
 
 [**Browse all seven QA projects →**](https://github.com/demrkmoore-cell/QA-Portfolio-Showcase#project-portfolio)
 
-## Engineering Mindset
+## About the Author
 
-I value clear test objectives, maintainable automation, meaningful assertions, reproducible results, and documentation that helps another person understand what is being tested and why. The repositories are intended to show both the testing work and the discipline behind organizing, executing, and maintaining it.
+I'm DeMarko Clay Moore, a Quality Assurance professional focused on building reliable software through hands-on testing, API validation, database testing, and test automation.
+
+I believe strong QA is about more than finding defects—it's about improving software quality, strengthening reliability, and building confidence in every release. I independently design, develop, test, and maintain the projects featured in this portfolio, showcasing practical skills across modern QA tools and technologies.
 
 ---
 
