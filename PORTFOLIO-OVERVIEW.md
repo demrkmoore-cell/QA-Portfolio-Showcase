@@ -5,7 +5,7 @@
 
 ## Professional Focus
 
-I am building my career in Quality Assurance Engineering, with a practical focus on manual and functional testing, REST API testing, backend and database validation, and test automation. My portfolio demonstrates hands-on work across Python, Java, TypeScript, SQL, Playwright, Selenium, and automated CI workflows.
+I focus on Quality Assurance Engineering, with hands-on work in manual and functional testing, REST API testing, backend and database validation, and test automation. My portfolio demonstrates practical projects across Python, Java, TypeScript, SQL, Playwright, Selenium, and automated CI workflows.
 
 I approach testing by identifying expected behavior, designing checks at the appropriate level, validating results, documenting coverage, and using repeatable automation to support regression confidence.
 
