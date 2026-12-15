@@ -15,13 +15,15 @@ The overview is intentionally separate from the project list below, so visitors 
 ## Project Portfolio
 
 ### 1. [Spring Boot API Testing](https://github.com/demrkmoore-cell/Spring-Boot-API-Testing)
-**Java 17 · Spring Boot · Spring MVC · Maven · JUnit 5 · MockMvc**
+**Java 17 · Spring Boot 4 · Spring MVC · Maven · JUnit 5 · MockMvc**
 
-A REST API testing project covering task CRUD operations and request validation. Includes controller-level tests and HTTP integration tests against a running Spring Boot application with embedded Tomcat.
+A task-management REST API with create, retrieve, update, and delete endpoints, HTTP status-code handling, and request validation. Automated coverage verifies successful operations, missing-resource responses, invalid input, and application startup.
 
-- Tests cover successful requests, validation errors, and not-found responses.
-- Latest verified test run: **17 tests passed**.
-- Uses in-memory storage; no external database is required.
+- **6 controller tests** validate controller behavior, including successful requests, missing task IDs, blank titles, and title/description length limits.
+- **10 HTTP integration tests** exercise the API against a running Spring Boot application with embedded Tomcat, covering CRUD workflows, 404 responses, and validation failures.
+- **1 application-context test** verifies that the Spring application context loads successfully.
+- **Latest verified test result: 17 tests passed, 0 failures, 0 errors, 0 skipped.**
+- Uses in-memory task storage; no external database is required.
 
 ### 2. [TypeScript Playwright Learning](https://github.com/demrkmoore-cell/TypeScript-Playwright-Learning)
 **TypeScript · Playwright · API Testing · UI Automation**
